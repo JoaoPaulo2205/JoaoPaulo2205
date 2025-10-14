@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="145" src="[https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjB2bHBwZDFheXdobnMwb3hsMGJlOXFvZTBucXV0NXh3cHgyNnhjZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif)"  />
+  <img height="145" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjB2bHBwZDFheXdobnMwb3hsMGJlOXFvZTBucXV0NXh3cHgyNnhjZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif"  />
 </div>
 
 ###
@@ -41,16 +41,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=JoaoPaulo2205&theme=transparent&hide_border=true&layout=compact" alt="wakatime stats" />
 </div>
 
 ###
