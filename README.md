@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="145" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+  <img height="145" src="[https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjB2bHBwZDFheXdobnMwb3hsMGJlOXFvZTBucXV0NXh3cHgyNnhjZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif)"  />
 </div>
 
 ###
@@ -48,12 +48,9 @@
 <h3 align="left">🔥   My Stats :</h3>
 
 ###
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoaoPaulo2205&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPaulo2205&layout=compact&langs_count=7&theme=dracula"/>
-</div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=JoaoPaulo2205&theme=dracula&hide_border=false&border_radius=5" height="220" alt="streak graph"  /></div>
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=JoaoPaulo2205&theme=transparent&hide_border=true&layout=compact" alt="wakatime stats" />
+</div>
 
 ###
