@@ -48,9 +48,12 @@
 <h3 align="left">🔥   My Stats :</h3>
 
 ###
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoaoPaulo2205&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPaulo2205&layout=compact&langs_count=7&theme=dracula"/>
+</div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=JoaoPaulo2205&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+  <img src="https://streak-stats.demolab.com?user=JoaoPaulo2205&theme=dracula&hide_border=false&border_radius=5" height="220" alt="streak graph"  /></div>
 
 ###
