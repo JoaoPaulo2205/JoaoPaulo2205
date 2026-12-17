@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">I'm João from Rio Verde<br><br>- 🔭 I’m working as Backend Java Developer<br>- 📚 I'm currently learning Java & SQL<br>- ⚡ In my free time I like to create new projects or solve rubiks cube</p>
+<p align="left">I'm João Paulo from Rio Verde, GO, Brazil<br><br>- 🤖 I'm an AI Developer with 8 months of experience building with Claude, Codex and Antigravity<br>- 🔭 I also have experience with Java, Python and SQL databases<br>- 📚 I'm studying Software Engineering at UNIRV<br>- ⚡ In my free time I like to create new projects or solve Rubik's Cubes</p>
 
 ###
 
@@ -38,9 +38,17 @@
 ###
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" height="40" alt="mariadb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
 </div>
 
 ###
