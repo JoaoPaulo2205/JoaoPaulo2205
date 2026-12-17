@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">I'm João Paulo from Rio Verde, GO, Brazil<br><br>- 🤖 I'm an AI Developer with 8 months of experience building with Claude, Codex and Antigravity<br>- 🔭 I also have experience with Java, Python and SQL databases<br>- 📚 I'm studying Software Engineering at UNIRV<br>- ⚡ In my free time I like to create new projects or solve Rubik's Cubes</p>
+<p align="left">I'm João Paulo from Rio Verde - GO, Brazil<br><br>- 🤖 I'm an AI Developer with almost a year of experience building with Claude, Codex and Antigravity<br>- 🔭 I also have experience with Java, Python and SQL databases<br>- 📚 I'm studying Software Engineering at UNIRV<br>- ⚡ In my free time I like to create new projects or solve Rubik's Cubes</p>
 
 ###
 
@@ -38,6 +38,8 @@
 ###
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" heihgt="40" alt="claude logo"  />
+  <img width="12">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
